@@ -1,0 +1,17 @@
+{
+  "name": "library-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Figma plugin: trace which layers reference which library variable collections",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "esbuild test/*.test.ts --bundle --platform=node --outdir=dist-test --log-level=warning && node dist-test/mock-figma.test.js && node dist-test/swap.test.js && node dist-test/swap-instances.test.js"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.142.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}
