@@ -1,6 +1,7 @@
 {
   "name": "library-tracker",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "description": "Figma plugin: trace which layers reference which library variable collections",
   "scripts": {

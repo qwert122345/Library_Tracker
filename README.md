@@ -174,3 +174,7 @@ test/
 - 원격 변수의 alias 대상이 파일에 import되지 않았으면 `getVariableByIdAsync`가 null을 반환해 간접 참조가 누락될 수 있습니다.
 - 전체 페이지 스캔은 각 페이지를 `page.loadAsync()`로 순차 로드합니다 (진행률을 페이지 단위로 보여주기 위해 `loadAllPagesAsync` 대신 사용).
 - 매우 큰 파일에서는 텍스트 노드의 `getStyledTextSegments` 호출이 스캔 시간의 대부분을 차지할 수 있습니다.
+
+## License
+
+[MIT](LICENSE)
